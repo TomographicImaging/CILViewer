@@ -15,10 +15,10 @@ Dependencies:
   - removed importlib_metadata, required for python <3.8 (#482)
   - optional dependency on matplotlib >= 3.9
 Bugfixes:
-  - removes hang on macos with Qt6 (PySide6)
-  - bugfix for matplotlib >= 3.9
-  - bugfix unittests for numpy > 2.2
-  - removed conda-verify package in GHA
+  - removes hang on macos with Qt6 (PySide6) (#491)
+  - bugfix for matplotlib >= 3.9 (#491)
+  - bugfix unittests for numpy > 2.2 (#491)
+  - removed conda-verify package in GHA (#491)
 CI:
   -  Created new action for conda build and publish - no longer uses conda-package-publish-action (#486)
 
